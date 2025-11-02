@@ -1,0 +1,36 @@
+F:\DB project\DB project\bin\Debug\DB project.exe
+F:\DB project\DB project\bin\Debug\DB project.exe.config
+F:\DB project\DB project\obj\Debug\DB project.csproj.AssemblyReference.cache
+F:\DB project\DB project\obj\Debug\DB_project.AccountManagment_Seller.resources
+F:\DB project\DB project\obj\Debug\DB_project.AdminDashboard.resources
+F:\DB project\DB project\obj\Debug\DB_project.Analytics.resources
+F:\DB project\DB project\obj\Debug\DB_project.Cart.resources
+F:\DB project\DB project\obj\Debug\DB_project.Customer_Main.resources
+F:\DB project\DB project\obj\Debug\DB_project.login_Admin.resources
+F:\DB project\DB project\obj\Debug\DB_project.Logistics.resources
+F:\DB project\DB project\obj\Debug\DB_project.ManageProducts.resources
+F:\DB project\DB project\obj\Debug\DB_project.ManageUsers_admin.resources
+F:\DB project\DB project\obj\Debug\DB_project.Notification_Logistics.resources
+F:\DB project\DB project\obj\Debug\DB_project.Order_Tracking.resources
+F:\DB project\DB project\obj\Debug\DB_project.Orders_seller.resources
+F:\DB project\DB project\obj\Debug\DB_project.OrdersOversight_Admin.resources
+F:\DB project\DB project\obj\Debug\DB_project.OrderTracking_Logistics.resources
+F:\DB project\DB project\obj\Debug\DB_project.Product_Managment.resources
+F:\DB project\DB project\obj\Debug\DB_project.ProfileManagment.resources
+F:\DB project\DB project\obj\Debug\DB_project.Report_n_Analytics_Admin.resources
+F:\DB project\DB project\obj\Debug\DB_project.Reviews.resources
+F:\DB project\DB project\obj\Debug\DB_project.Reviews_Admin.resources
+F:\DB project\DB project\obj\Debug\DB_project.SellerRegistration.resources
+F:\DB project\DB project\obj\Debug\DB_project.seller_dashboard.resources
+F:\DB project\DB project\obj\Debug\DB_project.Seller_login.resources
+F:\DB project\DB project\obj\Debug\DB_project.ShipmentScheduling_Logistic.resources
+F:\DB project\DB project\obj\Debug\DB_project.Welcome.resources
+F:\DB project\DB project\obj\Debug\DB_project.Wishlist.resources
+F:\DB project\DB project\obj\Debug\DB_project.loginpagecs.resources
+F:\DB project\DB project\obj\Debug\DB_project.Properties.Resources.resources
+F:\DB project\DB project\obj\Debug\DB_project.Registration.resources
+F:\DB project\DB project\obj\Debug\DB project.csproj.GenerateResource.cache
+F:\DB project\DB project\obj\Debug\DB project.csproj.CoreCompileInputs.cache
+F:\DB project\DB project\obj\Debug\DB project.exe
+F:\DB project\DB project\obj\Debug\DB project.pdb
+F:\DB project\DB project\bin\Debug\DB project.pdb
